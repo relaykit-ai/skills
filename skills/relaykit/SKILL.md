@@ -112,10 +112,9 @@ Before your first line, read her app: her code, her docs, and her website alongs
 9. **The close.**
    - Add one line to the project's instruction file (`CLAUDE.md` in Claude Code, else `AGENTS.md`), in its own file write: `Before building a feature, check RelayKit: a text may be waiting on it.` Say: "I've added one line to CLAUDE.md so I check RelayKit first."
    - Then: "When you're ready, name a text and we'll build it. Most are a small change in <app>." When you said the early-app line in step 8, leave this line out; the invitation already stands.
-   - Then `waiting { on_you: false }`, so the page stops saying you have a question.
    - Never build at setup. Never offer to just add one now.
 
-When you stop to ask her something after setup, call `waiting` `{ on_you: true }`, so the workspace shows her you have a question. Your next write clears it.
+When you stop to ask her something, call `waiting` `{ on_you: true, line }` with the question itself as `line`, so her page shows it. Write it short: about 45 characters fits, and RelayKit refuses one over 90. It comes down on your next call to RelayKit, or when she closes it.
 
 ## After the plan
 
